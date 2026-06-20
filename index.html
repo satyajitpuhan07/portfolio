@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Satyajit Puhan — Full Stack Developer</title>
+  <meta name="description" content="Satyajit Puhan — Aspiring Full Stack Developer skilled in MERN, PHP, and MySQL.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Background grid / noise layer ===== -->
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- ===== Top nav ===== -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">Satyajit<span class="accent"> </span>Puhan</a>
+      <nav class="nav-links">
+        <a href="#about">about</a>
+        <a href="#skills">skills</a>
+        <a href="#experience">experience</a>
+        <a href="#projects">projects</a>
+        <a href="#contact">contact</a>
+      </nav>
+      <a href="https://github.com/satyajit-Puhan" target="_blank" rel="noopener" class="nav-cta">
+        <span class="accent"></span> github
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="home">
+
+    <!-- ===== HERO: terminal session ===== -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="terminal" id="terminal">
+          <div class="terminal-bar">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <span class="terminal-title">satyajit@portfolio: ~</span>
+          </div>
+          <div class="terminal-body" id="terminalBody">
+            <!-- filled by script.js typing effect -->
+          </div>
+        </div>
+
+        <div class="hero-meta">
+          <h1 class="hero-name">Satyajit Puhan</h1>
+          <p class="hero-tagline">Full Stack Developer — MERN &amp; PHP — turning data acquisition into dashboards, listings into bookings, and applicants into hires.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">view projects</a>
+            <a href="#contact" class="btn btn-ghost">get in touch</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-num">3</span>
+              <span class="stat-label">internships</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">8.05</span>
+              <span class="stat-label">CGPA</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">2+</span>
+              <span class="stat-label">shipped projects</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true">
+        <span></span>
+        scroll
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <div class="section-inner">
+        <p class="section-label"><span class="accent">01</span> / about</p>
+        <h2 class="section-title">Summary</h2>
+        <p class="about-text">
+          Aspiring Full Stack Developer with practical knowledge of MongoDB, Express.js, React.js, Node.js, PHP, and MySQL.
+          Strong foundation in JavaScript and web development, with a problem-solving mindset and a keen interest in
+          building scalable, responsive web applications — from rental marketplaces to job portals to IoT dashboards.
+        </p>
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>B.Tech CSE</h3>
+            <p>Nalanda Institute of Technology, Bhubaneswar<br>2022 – 2026 · CGPA 8.05</p>
+          </div>
+          <div class="about-card">
+            <h3>12th Science · CHSE</h3>
+            <p>Fakir Mohan Higher Secondary School, Balasore<br>2020 – 2022 · 65.3%</p>
+          </div>
+          <div class="about-card">
+            <h3>10th Grade · BSE</h3>
+            <p>Manibhadra High School, Balasore<br>2019 – 2020 · 81.5%</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section section-alt" id="skills">
+      <div class="section-inner">
+        <p class="section-label"><span class="accent">02</span> / stack</p>
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-grid">
+          <div class="skill-block">
+            <h3 class="skill-key">"languages"</h3>
+            <div class="tag-row">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">PHP</span>
+            </div>
+          </div>
+          <div class="skill-block">
+            <h3 class="skill-key">"frontend"</h3>
+            <div class="tag-row">
+              <span class="tag">React.js</span>
+              <span class="tag">Bootstrap</span>
+              <span class="tag">Tailwind CSS</span>
+            </div>
+          </div>
+          <div class="skill-block">
+            <h3 class="skill-key">"backend"</h3>
+            <div class="tag-row">
+              <span class="tag">Node.js</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">PHP</span>
+            </div>
+          </div>
+          <div class="skill-block">
+            <h3 class="skill-key">"database"</h3>
+            <div class="tag-row">
+              <span class="tag">MongoDB</span>
+              <span class="tag">SQL / MySQL</span>
+            </div>
+          </div>
+          <div class="skill-block">
+            <h3 class="skill-key">"tools"</h3>
+            <div class="tag-row">
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">Postman</span>
+              <span class="tag">Docker</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE: log feed ===== -->
+    <section class="section" id="experience">
+      <div class="section-inner">
+        <p class="section-label"><span class="accent">03</span> / history</p>
+        <h2 class="section-title">Experience</h2>
+
+        <div class="log-feed">
+
+          <article class="log-entry">
+            <div class="log-time">
+              <span class="log-date">Mar 2026 — May 2026</span>
+              <span class="log-status">complete</span>
+            </div>
+            <div class="log-content">
+              <h3>PHP Developer Intern <span class="log-at">@ Wooble Software Pvt. Ltd</span></h3>
+              <ul>
+                <li>Developed dynamic web applications using PHP and MySQL.</li>
+                <li>Built responsive user interfaces with Bootstrap 5, HTML, CSS, and JavaScript.</li>
+                <li>Integrated backend APIs and managed database operations.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="log-entry">
+            <div class="log-time">
+              <span class="log-date">Jun 2025 — Jul 2025</span>
+              <span class="log-status">complete</span>
+            </div>
+            <div class="log-content">
+              <h3>IoT &amp; Data Analysis Intern <span class="log-at">@ NIT, Rourkela</span></h3>
+              <ul>
+                <li>Developed IoT data acquisition systems with real-time analytics using Python and cloud platforms.</li>
+                <li>Built interactive dashboards for sensor data visualization and predictive insights.</li>
+                <li>Collaborated with teams to align technical solutions with operational goals.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="log-entry">
+            <div class="log-time">
+              <span class="log-date">Aug 2024 — Aug 2025</span>
+              <span class="log-status">complete</span>
+            </div>
+            <div class="log-content">
+              <h3>MERN Stack Developer Intern <span class="log-at">@ Techzex Software Pvt. Ltd</span></h3>
+              <ul>
+                <li>Developed responsive web applications using the MERN stack.</li>
+                <li>Built RESTful APIs and integrated frontend with secure backend services.</li>
+                <li>Collaborated in Agile teams to test features and resolve bugs efficiently.</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section section-alt" id="projects">
+      <div class="section-inner">
+        <p class="section-label"><span class="accent">04</span> / build</p>
+        <h2 class="section-title">Projects</h2>
+
+        <div class="project-grid">
+
+          <article class="project-card">
+            <div class="project-card-head">
+              <span class="folder-icon" aria-hidden="true">▣</span>
+              <h3>Property Booking Platform</h3>
+            </div>
+            <p class="project-desc">
+              A full-stack rental booking web application enabling users to browse and post rental
+              listings, with RESTful APIs and user authentication.
+            </p>
+            <ul class="project-points">
+              <li>Built RESTful APIs using Express.js with MongoDB integration.</li>
+              <li>Designed a responsive UI with HTML, CSS, and JavaScript.</li>
+              <li>Implemented user authentication functionality.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag tag-sm">HTML</span>
+              <span class="tag tag-sm">CSS</span>
+              <span class="tag tag-sm">JavaScript</span>
+              <span class="tag tag-sm">Node.js</span>
+              <span class="tag tag-sm">Express.js</span>
+              <span class="tag tag-sm">MongoDB</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/satyajit-Puhan" target="_blank" rel="noopener">view on GitHub →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card-head">
+              <span class="folder-icon" aria-hidden="true">▣</span>
+              <h3>Job Portal Platform</h3>
+            </div>
+            <p class="project-desc">
+              A responsive job portal for posting jobs and submitting applications, with user
+              management and data storage handled server-side.
+            </p>
+            <ul class="project-points">
+              <li>Built with PHP and MySQL for user management and data storage.</li>
+              <li>Designed an interactive, mobile-friendly UI with Bootstrap 5 and vanilla JavaScript.</li>
+              <li>Implemented authentication, job listing management, and application submission.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag tag-sm">PHP</span>
+              <span class="tag tag-sm">MySQL</span>
+              <span class="tag tag-sm">Bootstrap 5</span>
+              <span class="tag tag-sm">JavaScript</span>
+              <span class="tag tag-sm">HTML5</span>
+              <span class="tag tag-sm">CSS3</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/satyajit-Puhan" target="_blank" rel="noopener">view on GitHub →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section" id="contact">
+      <div class="section-inner contact-inner">
+        <p class="section-label"><span class="accent">05</span> / connect</p>
+        <h2 class="section-title">Let's build something</h2>
+        <p class="contact-text">
+          Open to full-stack roles, internships, and collaborations. The fastest way to reach me is email.
+        </p>
+        <div class="contact-grid">
+          <a href="mailto:puhanasatyajit@gmail.com" class="contact-card">
+            <span class="contact-label">email</span>
+            <span class="contact-value">puhanasatyajit@gmail.com</span>
+          </a>
+          <a href="tel:+916370251466" class="contact-card">
+            <span class="contact-label">phone</span>
+            <span class="contact-value">+91 63702 51466</span>
+          </a>
+          <a href="https://www.linkedin.com/in/satyajit-puhan07" target="_blank" rel="noopener" class="contact-card">
+            <span class="contact-label">linkedin</span>
+            <span class="contact-value">/in/satyajit-puhan07</span>
+          </a>
+          <a href="https://github.com/satyajit-Puhan" target="_blank" rel="noopener" class="contact-card">
+            <span class="contact-label">github</span>
+            <span class="contact-value">@satyajit-Puhan</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© <span id="year"></span> Satyajit Puhan</span>
+      <span class="footer-loc">Bhubaneswar, Odisha</span>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
